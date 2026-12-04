@@ -54,13 +54,3 @@ class Program
     Console.WriteLine(bestCandidate);
   }
 }
-
-
-
-//Uppgiften handlar om att jämföra svar från flera kandidater.
-
-//Vi får veta hur många kandidater vi har och hur många svar varje kandidat har.
-
-//Programmet kontrollerar alla svar, räknar hur många rätt varje kandidat har och skriver sedan ut numret på kandidaten som har flest rätta svar.
-
-//Om två kandidater har lika många rätt väljer programmet kandidaten med lägst nummer.
